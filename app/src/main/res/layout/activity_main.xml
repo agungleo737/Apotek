@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8F3"
+    tools:context=".MainActivity">
+
+    <RelativeLayout
+        android:id="@+id/eks_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        android:elevation="4dp"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="12dp">
+        <TextView
+            android:id="@+id/eks_judul_app"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SehatIn"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#A20303"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"/>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true">
+            <FrameLayout
+                android:id="@+id/eks_layout_toko"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_header_button"
+                android:layout_marginEnd="8dp">
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/tokobat"
+                    android:contentDescription="Toko" />
+            </FrameLayout>
+            <FrameLayout
+                android:id="@+id/eks_layout_cart"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_header_button">
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_heart_full"
+                    android:contentDescription="Favorit" />
+            </FrameLayout>
+        </LinearLayout>
+    </RelativeLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/eks_nested_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/eks_header"
+        android:layout_above="@id/eks_bottom_nav"
+        android:clipToPadding="false"
+        android:paddingHorizontal="14dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="8dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/eks_banner"
+                android:layout_width="match_parent"
+                android:layout_height="115dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_banner_gradient"
+                android:padding="14dp">
+                <TextView
+                    android:id="@+id/eks_banner_judul"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Apotek SehatIn"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#A20303"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/eks_banner_gambar" />
+                <TextView
+                    android:id="@+id/eks_banner_slogan"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Solusi Cepat, Obat Tepat, Hidup Sehat!"
+                    android:textColor="#A20303"
+                    android:textSize="12sp"
+                    android:textStyle="italic|bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/eks_banner_judul"
+                    app:layout_constraintEnd_toStartOf="@id/eks_banner_gambar" />
+                <TextView
+                    android:id="@+id/eks_banner_promo"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Diskon s/d 20% khusus hari ini"
+                    android:textColor="#555555"
+                    android:textSize="11sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/eks_banner_slogan"
+                    app:layout_constraintEnd_toStartOf="@id/eks_banner_gambar" />
+                <ImageView
+                    android:id="@+id/eks_banner_gambar"
+                    android:layout_width="85dp"
+                    android:layout_height="85dp"
+                    android:scaleType="fitCenter"
+                    app:srcCompat="@drawable/obatt"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <LinearLayout
+                android:id="@+id/eks_layout_search"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginBottom="20dp"
+                android:background="@drawable/bg_search_chibi"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="14dp">
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:src="@drawable/pencarian"
+                    android:contentDescription="Cari" />
+                <EditText
+                    android:id="@+id/eks_cari"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@android:color/transparent"
+                    android:hint="Cari obat atau vitamin..."
+                    android:textSize="13sp"
+                    android:layout_marginStart="8dp"
+                    android:inputType="text"
+                    android:importantForAutofill="no" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/eks_judul_produk"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Daftar Produk Obat"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#1A1A1A"
+                android:layout_marginBottom="8dp"/>
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/eks_rv_produk"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                tools:listitem="@layout/item_product_card" />
+            <LinearLayout
+                android:id="@+id/eks_layout_not_found"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:paddingTop="40dp"
+                android:paddingBottom="40dp"
+                android:visibility="gone">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/not_found"
+                    android:contentDescription="Tidak ditemukan" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Obat tidak ditemukan"
+                    android:textSize="14sp"
+                    android:textColor="#A20303"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <LinearLayout
+        android:id="@+id/eks_bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:layout_alignParentBottom="true"
+        android:background="#FFFFFF"
+        android:elevation="10dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <LinearLayout
+            android:id="@+id/eks_nav_home"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/home"
+                android:contentDescription="Home" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Home"
+                android:textSize="11sp"
+                android:textColor="#A20303"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/eks_nav_transaksi"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/transaksi"
+                android:contentDescription="Transaksi" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Transaksi"
+                android:textSize="11sp"
+                android:textColor="#757575"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/eks_nav_favorit"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/profile"
+                android:contentDescription="Profil" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Profile"
+                android:textSize="11sp"
+                android:textColor="#757575"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</RelativeLayout>

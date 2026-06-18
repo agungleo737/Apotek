@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ubah Password"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#A20303"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Password Lama -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Password Lama"
+        android:textSize="12sp"
+        android:textColor="#AAAAAA"
+        android:layout_marginBottom="4dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_input"
+        android:paddingLeft="12dp"
+        android:paddingRight="8dp"
+        android:layout_marginBottom="16dp">
+
+        <EditText
+            android:id="@+id/etPasswordLama"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:hint="Masukkan password lama"
+            android:textSize="14sp"
+            android:textColor="#2D2D2D"
+            android:textColorHint="#BBBBBB"
+            android:background="@null"
+            android:inputType="textPassword"
+            android:maxLines="1"/>
+
+        <ImageView
+            android:id="@+id/btnToggleLama"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/mata_tertutup"
+            android:padding="4dp"
+            android:contentDescription="Toggle password lama"/>
+    </LinearLayout>
+
+    <!-- Password Baru -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Password Baru"
+        android:textSize="12sp"
+        android:textColor="#AAAAAA"
+        android:layout_marginBottom="4dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_input"
+        android:paddingLeft="12dp"
+        android:paddingRight="8dp"
+        android:layout_marginBottom="16dp">
+
+        <EditText
+            android:id="@+id/etPasswordBaru"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:hint="Masukkan password baru"
+            android:textSize="14sp"
+            android:textColor="#2D2D2D"
+            android:textColorHint="#BBBBBB"
+            android:background="@null"
+            android:inputType="textPassword"
+            android:maxLines="1"/>
+
+        <ImageView
+            android:id="@+id/btnToggleBaru"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/mata_tertutup"
+            android:padding="4dp"
+            android:contentDescription="Toggle password baru"/>
+    </LinearLayout>
+
+    <!-- Konfirmasi Password Baru -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Konfirmasi Password Baru"
+        android:textSize="12sp"
+        android:textColor="#AAAAAA"
+        android:layout_marginBottom="4dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_input"
+        android:paddingLeft="12dp"
+        android:paddingRight="8dp"
+        android:layout_marginBottom="24dp">
+
+        <EditText
+            android:id="@+id/etKonfirmasi"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:hint="Ulangi password baru"
+            android:textSize="14sp"
+            android:textColor="#2D2D2D"
+            android:textColorHint="#BBBBBB"
+            android:background="@null"
+            android:inputType="textPassword"
+            android:maxLines="1"/>
+
+        <ImageView
+            android:id="@+id/btnToggleKonfirmasi"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/mata_tertutup"
+            android:padding="4dp"
+            android:contentDescription="Toggle konfirmasi"/>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end">
+
+        <Button
+            android:id="@+id/btnbatal"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="Batal"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#A20303"
+            android:background="@null"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
+            android:layout_marginRight="8dp"/>
+
+        <Button
+            android:id="@+id/btnsimpan"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="Simpan"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#A20303"
+            android:paddingLeft="20dp"
+            android:paddingRight="20dp"/>
+    </LinearLayout>
+
+</LinearLayout>
